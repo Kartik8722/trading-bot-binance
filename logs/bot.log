@@ -1,0 +1,8 @@
+2026-05-01 11:55:12,637 - INFO - Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 11:55:12,638 - ERROR - Error: API Secret required for private endpoints
+2026-05-01 12:02:39,616 - INFO - Request: BTCUSDT BUY MARKET 0.001 None
+2026-05-01 12:02:40,648 - INFO - Response: {'orderId': 13095551117, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa9aebfcfa87e6f56a79bb', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617161998}
+2026-05-01 12:03:51,304 - INFO - Request: BTCUSDT SELL LIMIT 0.001 30000.0
+2026-05-01 12:03:52,327 - ERROR - Error: APIError(code=-4024): Limit price can't be lower than 73255.67.
+2026-05-01 12:04:48,827 - INFO - Request: BTCUSDT BUY LIMIT 0.001 70000.0
+2026-05-01 12:04:49,877 - INFO - Response: {'orderId': 13095555867, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ54cefab5b80e64d78b4193', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777617291258}
